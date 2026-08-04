@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Hébergeur vidéo{% endblock %}
+{% block content %}
+    <h1>Hébergeur vidéo</h1>
+    <p style="color:#888; margin-bottom:24px; font-size:0.95rem;">
+        Les vidéos ne sont accessibles que par leur lien unique.
+    </p>
+    <a href="{{ url_for('login') }}" class="btn">Se connecter pour uploader</a>
+{% endblock %}

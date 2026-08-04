@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Vidéo uploadée{% endblock %}
+{% block content %}
+    <h1>Vidéo uploadée</h1>
+    <p style="color:#888; margin-bottom:8px;">Ton lien unique :</p>
+    <div class="link-box" id="link">{{ public_url }}</div>
+    <button onclick="navigator.clipboard.writeText(document.getElementById('link').innerText); this.innerText='Copié !';" style="margin-bottom:12px;">
+        Copier le lien
+    </button>
+    <a href="{{ url_for('watch', video_id=video_id) }}" class="btn" style="background:#222; color:#fff; border:1px solid #333;">
+        Voir la vidéo
+    </a>
+    <p class="small">
+        <a href="{{ url_for('upload') }}">Uploader une autre</a> ·
+        <a href="{{ url_for('logout') }}">Déconnexion</a>
+    </p>
+{% endblock %}

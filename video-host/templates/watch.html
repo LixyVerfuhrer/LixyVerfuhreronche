@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Vidéo{% endblock %}
+{% block extra_css %}
+<style>
+    .container { max-width: 900px; }
+    body { justify-content: flex-start; padding-top: 40px; }
+</style>
+{% endblock %}
+{% block content %}
+    <video controls playsinline style="width:100%; max-width:900px; border-radius:8px; background:#000;">
+        <source src="{{ url_for('serve_video', filename=filename) }}">
+        Ton navigateur ne peut pas lire cette vidéo.
+    </video>
+    <p class="meta">Lien privé · non listé</p>
+{% endblock %}

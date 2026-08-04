@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Connexion{% endblock %}
+{% block content %}
+    <h1>Connexion</h1>
+    <form method="POST">
+        <input type="password" name="password" placeholder="Mot de passe" required autofocus>
+        <button type="submit">Entrer</button>
+    </form>
+    <p class="small"><a href="{{ url_for('index') }}">← Retour</a></p>
+{% endblock %}
