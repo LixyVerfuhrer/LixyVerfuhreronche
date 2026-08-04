@@ -16,7 +16,7 @@ MAX_CONTENT_LENGTH = 500 * 1024 * 1024  # 500 MB max
 
 # Mot de passe pour uploader (change-le !)
 # Génère un hash avec : python -c "from werkzeug.security import generate_password_hash; print(generate_password_hash('tonmotdepasse'))"
-ADMIN_PASSWORD_HASH = generate_password_hash("password")  # ← CHANGE CE MOT DE PASSE
+ADMIN_PASSWORD_HASH = generate_password_hash("Jet'aimeMukha!")  # ← CHANGE CE MOT DE PASSE
 
 app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
 app.config["MAX_CONTENT_LENGTH"] = MAX_CONTENT_LENGTH
